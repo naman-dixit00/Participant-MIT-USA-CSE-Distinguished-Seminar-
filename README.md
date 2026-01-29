@@ -1,5 +1,12 @@
 # MIT CSE Distinguished Seminar: Justin Solomon
 
+<p align="center">
+  <img src="https://github.com/naman-dixit00/Participant-MIT-USA-CSE-Distinguished-Seminar-/blob/main/About/About%20Seminar.png" alt="Solomon Seminar Image - MIT CSE" width="600">
+  <br>
+  <em>Source: <a href="http://cse.mit.edu/seminars-and-events/solomon11dec25/">MIT Center for Computational Science & Engineering</a></em>
+</p>
+   
+
 This repository provides a curated summary and reference for the **CSE Distinguished Seminar** featuring **Justin Solomon**, Associate Professor at MIT's EECS and CSAIL.
 
 ## Seminar Details
